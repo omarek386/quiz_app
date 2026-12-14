@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Branded Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=200&section=header&text=Quiz%20App&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Interactive%20Timed%20Flutter%20Quiz%20Application&descAlignY=60&descColor=E6EDF3" width="100%" alt="Quiz App Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="Quiz App Header Banner" />
 
 <br />
 
@@ -244,6 +244,6 @@ quiz_app/
 <div align="center">
 
 <!-- Branded Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=100&section=footer" width="100%" alt="Quiz App Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="Quiz App Footer Banner" />
 
 </div>
